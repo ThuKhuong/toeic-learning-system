@@ -1,0 +1,18 @@
+{
+  "feature_version": "group_history_v1",
+  "feature_columns": [
+    "part",
+    "user_acc",
+    "user_part_acc",
+    "attempt_count",
+    "user_part_count",
+    "prior_elapsed_seconds",
+    "elapsed_time_missing"
+  ],
+  "elapsed_median_ms": 21000.0,
+  "history_policy": "update_after_each_completed_group",
+  "smoothing": {
+    "correct_pseudocount": 1,
+    "total_pseudocount": 2
+  }
+}

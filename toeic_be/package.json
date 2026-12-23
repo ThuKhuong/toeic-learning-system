@@ -1,0 +1,40 @@
+{
+  "name": "toeic_be",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node scripts/startUnified.js",
+    "start:ai": "node scripts/startUnified.js",
+    "migrate:attempt-ai": "node scripts/migrateAttemptPrediction.js",
+    "migrate:question-ai": "node scripts/migrateQuestionPrediction.js",
+    "dev": "nodemon --ignore private/ scripts/startUnified.js",
+    "migrate:vocabulary": "node scripts/migrateVocabularyLearning.js",
+    "migrate:personal-vocabulary": "node scripts/migratePersonalVocabulary.js",
+    "migrate:passage-review": "node scripts/migratePassageReview.js",
+    "generate:part7-template": "node scripts/generatePart7QuickTemplate.js",
+    "migrate:imports": "node scripts/migrateImports.js",
+    "migrate:test-soft-delete": "node scripts/migrateTestSoftDelete.js",
+    "migrate:vocabulary-soft-delete": "node scripts/migrateVocabularySoftDelete.js",
+    "migrate:resume": "node scripts/migrateResume.js",
+    "generate:import-templates": "node scripts/generateImportTemplates.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "multer": "^1.4.5-lts.1",
+    "adm-zip": "^0.5.12",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

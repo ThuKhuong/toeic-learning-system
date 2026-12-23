@@ -1,0 +1,21 @@
+{
+  "model": "lightgbm_question_catalog_v3",
+  "mode": "app_observation_only",
+  "feature_version": "app_question_catalog_v1",
+  "training_feature_version": "question_history_v3",
+  "feature_columns": [
+    "part",
+    "user_acc",
+    "attempt_count",
+    "user_part_acc",
+    "user_part_count",
+    "question_acc",
+    "question_count",
+    "question_unseen"
+  ],
+  "artifact_sha256": "ac9849b0ea1a6112b6aa1fca923678267551e814e7e31e92f45fb410f58a3fdd",
+  "source_run": "v3_20261105T080309Z_19311015",
+  "source_sha256": "ac9849b0ea1a6112b6aa1fca923678267551e814e7e31e92f45fb410f58a3fdd",
+  "training_rows": 353814,
+  "limitation": "Riiid-trained tag-free ablation; app catalog is built only from other app learners. App quality is unverified. No Riiid question IDs or catalog are used for app questions."
+}
